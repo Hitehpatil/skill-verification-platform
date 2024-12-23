@@ -294,7 +294,7 @@ const Quiz = () => {
       question: "What does HTML stand for?",
       options: [
         "HyperText Markup Language",
-        "HyperTool Multi Language",
+        "Hypertool Multi Language",
         "HomeTool Markup Language",
         "HyperTransfer Markup Language",
       ],
