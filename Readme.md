@@ -2,8 +2,8 @@
 
 A full-stack AI-powered technical assessment platform where learners take timed skill tests (**1 minute per question**) across **10+ technologies**, powered by real-time question generation via the **Google Gemini API**.
 
-- **Live Demo:** `[ADD-YOUR-LIVE-DEMO-URL]`
-- **Repository:** `[ADD-YOUR-GITHUB-REPO-URL]`
+- **Live Demo:** https://skills-verification.netlify.app/
+- **Repository:** `https://github.com/Hitehpatil/skill-verification-platform
 - **Built by:** [Hitesh Patil](https://github.com/Hitehpatil)
 
 ---
